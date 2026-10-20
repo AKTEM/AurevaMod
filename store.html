@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Aureva - Herbal Tea</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" role="status" style="width: 3rem; height: 3rem;"></div>
+    </div>
+    <!-- Spinner End -->
+
+<!-- Navbar Start -->
+<div class="container-fluid bg-white sticky-top">
+    <div class="container">
+        <nav class="navbar navbar-expand-lg bg-white navbar-light py-2 py-lg-0">
+
+            <!-- Website Logo -->
+            <a href="index.html" class="navbar-brand">
+                <img class="img-fluid" src="img/logo.jpg" alt="Aureva Herbals Logo">
+            </a>
+
+            <!-- Search Button -->
+            <button
+                type="button"
+                id="siteSearchButton"
+                class="btn btn-outline-primary rounded-circle d-flex align-items-center justify-content-center ms-auto me-2"
+                style="width: 42px; height: 42px; flex-shrink: 0;"
+                aria-label="Search website"
+                title="Search">
+                <i class="fa fa-search" aria-hidden="true"></i>
+            </button>
+
+            <!-- Mobile Navigation Toggle -->
+            <button
+                type="button"
+                class="navbar-toggler ms-0"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarCollapse"
+                aria-controls="navbarCollapse"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navigation Links -->
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+                <div class="navbar-nav ms-auto">
+
+                    <!-- Home: Dark grey normally, lemon green on hover -->
+                    <a href="index.html"
+                       class="nav-item nav-link active"
+                       style="color: #252C30;"
+                       onmouseover="this.style.setProperty('color', '#88B44E', 'important')"
+                       onmouseout="this.style.setProperty('color', '#252C30', 'important')">
+                        Home
+                    </a>
+
+                    <a href="about.html" class="nav-item nav-link">About</a>
+                    <a href="store.html" class="nav-item nav-link">Store</a>
+                    <a href="contact.html" class="nav-item nav-link">Contact</a>
+
+                </div>
+            </div>
+
+        </nav>
+    </div>
+</div>
+<!-- Navbar End -->
+
+
+   
+    <!-- Page Header Start -->
+    <div class="container-fluid page-header py-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container text-center py-5">
+            <h1 class="display-2 text-dark mb-4 animated slideInDown">Products</h1>
+            <nav aria-label="breadcrumb animated slideInDown">
+                <ol class="breadcrumb justify-content-center mb-0">
+                    <li class="breadcrumb-item"><a href="#">Home</a></li>
+                    <li class="breadcrumb-item"><a href="#">Pages</a></li>
+                    <li class="breadcrumb-item text-dark" aria-current="page">Products</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+    <!-- Page Header End -->
+
+
+   <!-- Products Start -->
+    <div class="container-fluid product py-5 my-5">
+        <div class="container py-5">
+            <div class="section-title text-center mx-auto wow fadeInUp" data-wow-delay="0.1s" style="max-width: 500px;">
+                <p class="fs-5 fw-medium fst-italic text-primary">Our Products</p>
+                <h1 class="display-6">Our Variaties of Herbal Teas</h1>
+            </div>
+            <div class="owl-carousel product-carousel wow fadeInUp" data-wow-delay="0.5s">
+                <a href="" class="d-block product-item rounded">
+                    <img src="img/product-1.png" alt="">
+                    <div class="bg-white shadow-sm text-center p-4 position-relative mt-n5 mx-4">
+                        <h4 class="text-primary">Senna Tea</h4>
+                        <span class="text-body">Supports digestion and promotes a gentle natural cleanse.</span>
+                    </div>
+                </a>
+                <a href="" class="d-block product-item rounded">
+                    <img src="img/product-2.png" alt="">
+                    <div class="bg-white shadow-sm text-center p-4 position-relative mt-n5 mx-4">
+                        <h4 class="text-primary">Soursop Tea</h4>
+                        <span class="text-body">Rich in natural plant compounds and supports overall wellness.</span>
+                    </div>
+                </a>
+                <a href="" class="d-block product-item rounded">
+                    <img src="img/product-3.png" alt="">
+                    <div class="bg-white shadow-sm text-center p-4 position-relative mt-n5 mx-4">
+                        <h4 class="text-primary">Blackcurrant Tea</h4>
+                        <span class="text-body">A fruity, refreshing tea packed with vibrant flavor and vitality.</span>
+                    </div>
+                </a>
+                <a href="" class="d-block product-item rounded">
+                    <img src="img/product-12.jpg" alt="">
+                    <div class="bg-white shadow-sm text-center p-4 position-relative mt-n5 mx-4">
+                        <h4 class="text-primary">Organic Detox Tea</h4>
+                        <span class="text-body">Gentle organic detox tea supporting natural cleansing and balance.</span>
+                    </div>
+                    </a>
+                <a href="" class="d-block product-item rounded">
+                    <img src="img/product-11.jpg" alt="">
+                    <div class="bg-white shadow-sm text-center p-4 position-relative mt-n5 mx-4">
+                        <h4 class="text-primary">Blackcurrant Tea</h4>
+                        <span class="text-body">Rich blackcurrant tea bursting with antioxidants and vibrant flavor.</span>
+                    </div>
+                    </a>
+                <a href="" class="d-block product-item rounded">
+                    <img src="img/product-10.jpg" alt="">
+                    <div class="bg-white shadow-sm text-center p-4 position-relative mt-n5 mx-4">
+                        <h4 class="text-primary">Silky Nut Tea</h4>
+                        <span class="text-body">Smooth silky nut tea with rich flavor and calming comfort.</span>
+                    </div>
+                    </a>
+                <a href="" class="d-block product-item rounded">
+                    <img src="img/product-8.jpg" alt="">
+                    <div class="bg-white shadow-sm text-center p-4 position-relative mt-n5 mx-4">
+                        <h4 class="text-primary">Gut Cleanse Tea</h4>
+                        <span class="text-body">Natural gut cleanse tea supports digestion and gentle detoxification.</span>
+                    </div>
+                    </a>
+                <a href="" class="d-block product-item rounded">
+                    <img src="img/product-7.jpg" alt="">
+                    <div class="bg-white shadow-sm text-center p-4 position-relative mt-n5 mx-4">
+                        <h4 class="text-primary">Soursop Tea</h4>
+                        <span class="text-body">Refreshing soursop tea rich in nutrients supporting wellness naturally.</span>
+                    </div>
+                    </a>
+                <a href="" class="d-block product-item rounded">
+                    <img src="img/product-6.jpg" alt="">
+                    <div class="bg-white shadow-sm text-center p-4 position-relative mt-n5 mx-4">
+                        <h4 class="text-primary">Moringa Tea</h4>
+                        <span class="text-body">Nutrient-rich and known for supporting energy and balance.</span>
+                    </div>
+                    </a>
+                <a href="" class="d-block product-item rounded">
+                    <img src="img/product-5.png" alt="">
+                    <div class="bg-white shadow-sm text-center p-4 position-relative mt-n5 mx-4">
+                        <h4 class="text-primary">Gorontula Tea</h4>
+                        <span class="text-body">A naturally soothing tea with a unique herbal profile.</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+    <!-- Products End -->
+
+
+<!-- Footer Start -->
+<div class="container-fluid bg-dark footer mt-5 py-5 wow fadeIn" data-wow-delay="0.1s">
+    <div class="container py-5">
+        <div class="row g-5">
+            <div class="col-lg-3 col-md-6">
+                <h4 class="text-primary mb-4">Our Office</h4>
+                <p class="mb-2"><i class="fa fa-map-marker-alt text-primary me-3"></i>Canada</p>
+                <p class="mb-2"><i class="fa fa-phone-alt text-primary me-3"></i>+1 437 339 0692</p>
+                <p class="mb-2"><i class="fa fa-envelope text-primary me-3"></i>holisticwellness
+                    @aurevaherbals.com</p>
+                <div class="d-flex pt-3">
+                    <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i class="fab fa-twitter"></i></a>
+                    <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i class="fab fa-facebook-f"></i></a>
+                    <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i class="fab fa-youtube"></i></a>
+                    <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <h4 class="text-primary mb-4">Quick Links</h4>
+                <a class="btn btn-link" href="about.html">About Us</a>
+                <a class="btn btn-link" href="contact.html">Contact Us</a>
+                <a class="btn btn-link" href="store.html">Store</a>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <h4 class="text-primary mb-4">Business Hours</h4>
+                <p class="mb-1">Monday - Friday</p>
+                <h6 class="text-light">09:00 am - 07:00 pm</h6>
+                <p class="mb-1">Saturday</p>
+                <h6 class="text-light">09:00 am - 12:00 pm</h6>
+                <p class="mb-1">Sunday</p>
+                <h6 class="text-light">Closed</h6>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <h4 class="text-primary mb-4">Newsletter</h4>
+                <p> Subscribe to our newsletter for updates on our new natural health products, latest arrivals, and exclusive offers to support your wellness journey. </p>
+
+                <div class="position-relative w-100">
+                    <input
+                        class="form-control bg-transparent w-100 py-3 ps-4 pe-5"
+                        type="email"
+                        placeholder="Your email"
+                        style="color: white; caret-color: white;"
+                    >
+
+                    <button
+                        type="button"
+                        class="btn btn-primary py-2 position-absolute top-0 end-0 mt-2 me-2"
+                    >
+                        SignUp
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Footer End -->
+
+
+
+
+    <!-- Copyright Start -->
+    <div class="container-fluid copyright py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    &copy; <a class="fw-medium" href="#">Aureva Herbals</a>, All Right Reserved.
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <!--/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. If you'd like to use the template without the footer author’s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. ***/-->
+                    Designed By <a class="fw-medium" href="https://wa.me/message/FXNRKNW7PG4DJ1">Brand Mint</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Copyright End -->
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+   <!-- Website Search Start -->
+<div id="siteSearchOverlay" class="site-search-overlay">
+
+    <div class="site-search-box">
+
+        <div class="site-search-header">
+            <h4 class="mb-0">Search Aureva Herbals</h4>
+
+            <button
+                type="button"
+                id="closeSiteSearch"
+                class="site-search-close"
+                aria-label="Close search"
+            >
+                &times;
+            </button>
+        </div>
+
+        <div class="site-search-form">
+
+            <div class="site-search-input-wrapper">
+                <i class="fa fa-search"></i>
+
+                <input
+                    type="search"
+                    id="siteSearchInput"
+                    placeholder="Search products, tea, wellness, about..."
+                    autocomplete="off"
+                    aria-label="Search website"
+                >
+
+                <button
+                    type="button"
+                    id="clearSiteSearch"
+                    class="site-search-clear"
+                    aria-label="Clear search"
+                    title="Clear"
+                >
+                    &times;
+                </button>
+            </div>
+
+        </div>
+
+        <div id="siteSearchStatus" class="site-search-status">
+            Start typing to search the website.
+        </div>
+
+        <div id="siteSearchResults" class="site-search-results"></div>
+
+    </div>
+
+</div>
+<!-- Website Search End -->
+
+    <!-- JavaScript Libraries -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+     <a href="https://wa.me/14373390692" class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp"></i></a>
+</body>
+
+</html>

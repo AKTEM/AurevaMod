@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Aureva - Herbal Tea</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" role="status" style="width: 3rem; height: 3rem;"></div>
+    </div>
+    <!-- Spinner End -->
+
+    
+<!-- Navbar Start -->
+<div class="container-fluid bg-white sticky-top">
+    <div class="container">
+        <nav class="navbar navbar-expand-lg bg-white navbar-light py-2 py-lg-0">
+
+            <!-- Website Logo -->
+            <a href="index.html" class="navbar-brand">
+                <img class="img-fluid" src="img/logo.jpg" alt="Aureva Herbals Logo">
+            </a>
+
+            <!-- Search Button -->
+            <button
+                type="button"
+                id="siteSearchButton"
+                class="btn btn-outline-primary rounded-circle d-flex align-items-center justify-content-center ms-auto me-2"
+                style="width: 42px; height: 42px; flex-shrink: 0;"
+                aria-label="Search website"
+                title="Search">
+                <i class="fa fa-search" aria-hidden="true"></i>
+            </button>
+
+            <!-- Mobile Navigation Toggle -->
+            <button
+                type="button"
+                class="navbar-toggler ms-0"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarCollapse"
+                aria-controls="navbarCollapse"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navigation Links -->
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+                <div class="navbar-nav ms-auto">
+
+                    <!-- Home: Dark grey normally, lemon green on hover -->
+                    <a href="index.html"
+                       class="nav-item nav-link active"
+                       style="color: #252C30;"
+                       onmouseover="this.style.setProperty('color', '#88B44E', 'important')"
+                       onmouseout="this.style.setProperty('color', '#252C30', 'important')">
+                        Home
+                    </a>
+
+                    <a href="about.html" class="nav-item nav-link">About</a>
+                    <a href="store.html" class="nav-item nav-link">Store</a>
+                    <a href="contact.html" class="nav-item nav-link">Contact</a>
+
+                </div>
+            </div>
+
+        </nav>
+    </div>
+</div>
+<!-- Navbar End -->
+
+    
+
+
+   <!-- Carousel Start -->
+<div class="container-fluid px-0 mb-5">
+    <div id="header-carousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+        <div class="carousel-inner">
+
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+                <img class="w-100" src="img/slide-1.jpg" alt="">
+                <div class="carousel-caption">
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8 text-center">
+                                <h1 class="display-2 text-dark mb-3">Aureva Herbals</h1>
+                                <p class="fs-4 text-white">Purely Sourced. Naturally Crafted. Exceptionally Fresh.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+                <img class="w-100" src="img/slide-2.jpg" alt="">
+                <div class="carousel-caption">
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8 text-center">
+                                <h1 class="display-5 text-dark mb-3">From the Fertile Lands of West Africa</h1>
+                                <p class="text-white">Every cup begins at the source. Partnering with local farmers for pure, chemical-free herbs.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+                <img class="w-100" src="img/slide-3.jpg" alt="">
+                <div class="carousel-caption">
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8 text-center">
+                                <h1 class="display-5 text-dark mb-3">100% Organic, Vegan & Cruelty-Free</h1>
+                                <p class="text-white">Certifiably Organic • 100% Plant-Based • Ethically Sourced</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="carousel-item">
+                <img class="w-100" src="img/slide-4.jpg" alt="">
+                <div class="carousel-caption">
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8 text-center">
+                                <h1 class="display-5 text-dark mb-3">Meticulously Crafted by Hand</h1>
+                                <p class="text-white">Only the most vibrant, nutrient-rich leaves are carefully selected.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 5 -->
+            <div class="carousel-item">
+                <img class="w-100" src="img/slide-5.jpg" alt="">
+                <div class="carousel-caption">
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8 text-center">
+                                <h1 class="display-5 text-dark mb-3">Air-Dried for Maximum Potency</h1>
+                                <p class="text-white">Natural drying preserves nutrients, essential oils, and aroma.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 6 -->
+            <div class="carousel-item">
+                <img class="w-100" src="img/slide-6.jpg" alt="">
+                <div class="carousel-caption">
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8 text-center">
+                                <h1 class="display-5 text-dark mb-3">Expertly Crafted & Quality Tested</h1>
+                                <p class="text-white">Blending tradition with modern standards for a clean, crisp taste.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 7 -->
+            <div class="carousel-item">
+                <img class="w-100" src="img/slide-7.png" alt="">
+                <div class="carousel-caption">
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8 text-center">
+                                <h1 class="display-5 text-dark mb-3">Refreshing Classics</h1>
+                                <p class="text-white">Soursop • Blackcurrant • Moringa — crafted for daily wellness.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 8 -->
+            <div class="carousel-item">
+                <img class="w-100" src="img/slide-8.jpg" alt="">
+                <div class="carousel-caption">
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8 text-center">
+                                <h1 class="display-5 text-dark mb-3">Targeted Wellness & Detox</h1>
+                                <p class="text-white">Detox • Gut Cleanse • Silky Nut — restore and energize naturally.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 9 -->
+            <div class="carousel-item">
+                <img class="w-100" src="img/slide-9.png" alt="">
+                <div class="carousel-caption">
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8 text-center">
+                                <h1 class="display-5 text-dark mb-3">Experience Freshness in Every Sip</h1>
+                                <p class="text-white mb-4">From West African soil to your cup—pure taste, preserved naturally.</p>
+                                <a href="#" class="btn btn-light rounded-pill px-4 py-2">Visit AurevaHerbals.com</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Controls -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#header-carousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#header-carousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+
+    </div>
+</div>
+<!-- Carousel End -->
+
+
+   <!-- About Start -->
+<div class="container-xxl py-5">
+    <div class="container">
+        <div class="row g-5">
+            
+            <!-- Images (Keep yours or update later) -->
+            <div class="col-lg-6">
+                <div class="row g-3">
+                    <div class="col-6 text-end">
+                        <img class="img-fluid bg-white w-100 mb-3 wow fadeIn" data-wow-delay="0.1s" src="img/about-1.jpg" alt="">
+                        <img class="img-fluid bg-white w-50 wow fadeIn" data-wow-delay="0.2s" src="img/about-3.jpg" alt="">
+                    </div>
+                    <div class="col-6">
+                        <img class="img-fluid bg-white w-50 mb-3 wow fadeIn" data-wow-delay="0.3s" src="img/about-4.jpg" alt="">
+                        <img class="img-fluid bg-white w-100 wow fadeIn" data-wow-delay="0.4s" src="img/about-2.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Content -->
+            <div class="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
+                <div class="section-title">
+                    <p class="fs-5 fw-medium fst-italic text-primary">Our Process</p>
+                    <h1 class="display-6">From Nature to Your Cup</h1>
+                </div>
+
+                <!-- Step 1 -->
+                <div class="row g-3 mb-4">
+                    <div class="col-sm-4">
+                        <img class="img-fluid bg-white w-100" src="img/about-7.jpg" alt="">
+                    </div>
+                    <div class="col-sm-8">
+                        <h5>Carefully Sourced Ingredients</h5>
+                        <p class="mb-0">
+                            We partner with trusted farmers across West Africa to source high-quality, organic herbs grown in rich, chemical-free soil.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="border-top mb-4"></div>
+
+                <!-- Step 2 -->
+                <div class="row g-3 mb-4">
+                    <div class="col-sm-8">
+                        <h5>Handpicked & Naturally Processed</h5>
+                        <p class="mb-0">
+                            Each leaf is handpicked and gently cleaned before being naturally air-dried to preserve nutrients, flavor, and aroma.
+                        </p>
+                    </div>
+                    <div class="col-sm-4">
+                       
+                    </div>
+                </div>
+
+                <div class="border-top mb-4"></div>
+
+                <!-- Step 3 -->
+                <div class="row g-3">
+                    <div class="col-sm-4">
+                        <img class="img-fluid bg-white w-100" src="img/about-5.png" alt="">
+                    </div>
+                    <div class="col-sm-8">
+                        <h5>Blended, Packaged & Delivered Fresh</h5>
+                        <p class="mb-0">
+                            Our teas are carefully blended, hygienically packaged, and sealed to ensure freshness, purity, and a premium experience in every sip.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+<!-- About End -->
+
+
+    <!-- Products Start -->
+    <div class="container-fluid product py-5 my-5">
+        <div class="container py-5">
+            <div class="section-title text-center mx-auto wow fadeInUp" data-wow-delay="0.1s" style="max-width: 500px;">
+                <p class="fs-5 fw-medium fst-italic text-primary">Our Products</p>
+                <h1 class="display-6">Our Variaties of Herbal Teas</h1>
+            </div>
+            <div class="owl-carousel product-carousel wow fadeInUp" data-wow-delay="0.5s">
+                <a href="" class="d-block product-item rounded">
+                    <img src="img/product-1.png" alt="">
+                    <div class="bg-white shadow-sm text-center p-4 position-relative mt-n5 mx-4">
+                        <h4 class="text-primary">Senna Tea</h4>
+                        <span class="text-body">Supports digestion and promotes a gentle natural cleanse.</span>
+                    </div>
+                </a>
+                <a href="" class="d-block product-item rounded">
+                    <img src="img/product-2.png" alt="">
+                    <div class="bg-white shadow-sm text-center p-4 position-relative mt-n5 mx-4">
+                        <h4 class="text-primary">Soursop Tea</h4>
+                        <span class="text-body">Rich in natural plant compounds and supports overall wellness.</span>
+                    </div>
+                </a>
+                <a href="" class="d-block product-item rounded">
+                    <img src="img/product-3.png" alt="">
+                    <div class="bg-white shadow-sm text-center p-4 position-relative mt-n5 mx-4">
+                        <h4 class="text-primary">Blackcurrant Tea</h4>
+                        <span class="text-body">A fruity, refreshing tea packed with vibrant flavor and vitality.</span>
+                    </div>
+                </a>
+                <a href="" class="d-block product-item rounded">
+                    <img src="img/product-12.jpg" alt="">
+                    <div class="bg-white shadow-sm text-center p-4 position-relative mt-n5 mx-4">
+                        <h4 class="text-primary">Organic Detox Tea</h4>
+                        <span class="text-body">Gentle organic detox tea supporting natural cleansing and balance.</span>
+                    </div>
+                    </a>
+                <a href="" class="d-block product-item rounded">
+                    <img src="img/product-11.jpg" alt="">
+                    <div class="bg-white shadow-sm text-center p-4 position-relative mt-n5 mx-4">
+                        <h4 class="text-primary">Blackcurrant Tea</h4>
+                        <span class="text-body">Rich blackcurrant tea bursting with antioxidants and vibrant flavor.</span>
+                    </div>
+                    </a>
+                <a href="" class="d-block product-item rounded">
+                    <img src="img/product-10.jpg" alt="">
+                    <div class="bg-white shadow-sm text-center p-4 position-relative mt-n5 mx-4">
+                        <h4 class="text-primary">Silky Nut Tea</h4>
+                        <span class="text-body">Smooth silky nut tea with rich flavor and calming comfort.</span>
+                    </div>
+                    </a>
+                <a href="" class="d-block product-item rounded">
+                    <img src="img/product-8.jpg" alt="">
+                    <div class="bg-white shadow-sm text-center p-4 position-relative mt-n5 mx-4">
+                        <h4 class="text-primary">Gut Cleanse Tea</h4>
+                        <span class="text-body">Natural gut cleanse tea supports digestion and gentle detoxification.</span>
+                    </div>
+                    </a>
+                <a href="" class="d-block product-item rounded">
+                    <img src="img/product-7.jpg" alt="">
+                    <div class="bg-white shadow-sm text-center p-4 position-relative mt-n5 mx-4">
+                        <h4 class="text-primary">Soursop Tea</h4>
+                        <span class="text-body">Refreshing soursop tea rich in nutrients supporting wellness naturally.</span>
+                    </div>
+                    </a>
+                <a href="" class="d-block product-item rounded">
+                    <img src="img/product-6.jpg" alt="">
+                    <div class="bg-white shadow-sm text-center p-4 position-relative mt-n5 mx-4">
+                        <h4 class="text-primary">Moringa Tea</h4>
+                        <span class="text-body">Nutrient-rich and known for supporting energy and balance.</span>
+                    </div>
+                    </a>
+                <a href="" class="d-block product-item rounded">
+                    <img src="img/product-5.png" alt="">
+                    <div class="bg-white shadow-sm text-center p-4 position-relative mt-n5 mx-4">
+                        <h4 class="text-primary">Gorontula Tea</h4>
+                        <span class="text-body">A naturally soothing tea with a unique herbal profile.</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+    <!-- Products End -->
+
+
+    <!-- Article Start -->
+    <div class="container-xxl py-5">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-5 wow fadeIn" data-wow-delay="0.1s">
+                    <img class="img-fluid" src="img/article.jpg" alt="">
+                </div>
+                <div class="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
+                    <div class="section-title">
+                        <p class="fs-5 fw-medium fst-italic text-primary"></p>
+                        <h1 class="display-6">The history of Herbal tea in the world</h1>
+                    </div>
+                    <p class="mb-4">Herbal tea has been cherished for centuries across cultures, from China to India, for its natural healing properties. Made from carefully selected herbs, it offers a soothing, caffeine-free experience while supporting digestion, relaxation, and overall wellness.</p>
+                    <p class="mb-4">Rich in antioxidants, herbal tea helps boost immunity and promote balance in the body. Today, it remains a timeless choice for those seeking a healthier, more natural lifestyle.</p>
+                    <a href="about.html" class="btn btn-primary rounded-pill py-3 px-5 ">Read More</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Article End -->
+
+
+   
+<!-- Article Section Start -->
+<div class="container-fluid video my-5" style="padding: 50px 0;">
+    <div class="container">
+        <div class="row align-items-center g-4">
+
+            <!-- Article Text -->
+            <div class="col-lg-6 py-3 wow fadeIn" data-wow-delay="0.1s">
+                <div>
+                    <h1 class="display-6 mb-4">
+                        Tea is a drink of
+                        <span class="text-white">health</span>
+                        and
+                        <span class="text-white">beauty</span>
+                    </h1>
+
+                    <h5 class="fw-normal lh-base fst-italic text-white mb-4">
+                        Discover premium herbal teas crafted for wellness,
+                        offering natural flavor, gentle cleansing, and daily
+                        balance for a healthier lifestyle.
+                    </h5>
+
+                    <p class="text-dark mb-4" style="line-height: 1.8;">
+                        At Aureva Herbals, we believe that nature offers
+                        a refreshing way to support your everyday wellness.
+                        Our carefully selected herbal teas bring together
+                        natural ingredients, distinctive flavors, and a
+                        simple, enjoyable tea experience. Whether you are
+                        starting your morning or winding down in the evening,
+                        discover a blend that fits your daily routine.
+                    </p>
+
+                    <div class="row g-3 mb-4">
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center">
+                                <div class="flex-shrink-0 btn-lg-square bg-white text-primary rounded-circle me-3">
+                                    <i class="fa fa-check"></i>
+                                </div>
+                                <span class="text-dark">Great tea assortment</span>
+                            </div>
+                        </div>
+
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center">
+                                <div class="flex-shrink-0 btn-lg-square bg-white text-primary rounded-circle me-3">
+                                    <i class="fa fa-check"></i>
+                                </div>
+                                <span class="text-dark">Natural ingredients</span>
+                            </div>
+                        </div>
+
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center">
+                                <div class="flex-shrink-0 btn-lg-square bg-white text-primary rounded-circle me-3">
+                                    <i class="fa fa-check"></i>
+                                </div>
+                                <span class="text-dark">Distinctive tea blends</span>
+                            </div>
+                        </div>
+
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center">
+                                <div class="flex-shrink-0 btn-lg-square bg-white text-primary rounded-circle me-3">
+                                    <i class="fa fa-check"></i>
+                                </div>
+                                <span class="text-dark">A refreshing daily ritual</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a class="btn btn-light rounded-pill py-3 px-5"
+                       href="store.html">
+                        Explore More
+                    </a>
+                </div>
+            </div>
+
+            <!-- Herbal Tea Image -->
+            <div class="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
+                <div class="h-100 d-flex align-items-center justify-content-center"
+                     style="min-height: 300px;">
+
+                    <img
+                        src="img/slide-6.jpg"
+                        alt="Aureva Herbals premium herbal tea"
+                        class="img-fluid rounded"
+                        style="width: 100%; height: 420px; object-fit: cover;"
+                        loading="lazy"
+                    >
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+<!-- Article Section End -->
+
+
+
+    <!-- Video Modal Start -->
+    <div class="modal modal-video fade" id="videoModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content rounded-0">
+                <div class="modal-header">
+                    <h3 class="modal-title" id="exampleModalLabel">Youtube Video</h3>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <!-- 16:9 aspect ratio -->
+                    <div class="ratio ratio-16x9">
+                        <iframe class="embed-responsive-item" src="" id="video" allowfullscreen allowscriptaccess="always"
+                            allow="autoplay"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Video Modal End -->
+
+
+    <!-- Store Start -->
+    <div class="container-xxl py-5">
+        <div class="container">
+            <div class="section-title text-center mx-auto wow fadeInUp" data-wow-delay="0.1s" style="max-width: 500px;">
+                <p class="fs-5 fw-medium fst-italic text-primary">Best Seller</p>
+                <h1 class="display-6">Want to stay healthy? Choose tea taste</h1>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="store-item position-relative text-center">
+                        <img class="img-fluid" src="img/product-11.jpg" alt="">
+                        <div class="p-4">
+                            <div class="text-center mb-3">
+                                <small class="fa fa-star text-primary"></small>
+                                <small class="fa fa-star text-primary"></small>
+                                <small class="fa fa-star text-primary"></small>
+                                <small class="fa fa-star text-primary"></small>
+                                <small class="fa fa-star text-primary"></small>
+                            </div>
+                            <h4 class="mb-3">Blackcurrant Tea</h4>
+                            <p>A fruity, refreshing tea packed with vibrant flavor and vitality.</p>
+                            
+                        </div>
+                        <div class="store-overlay">
+                            <a href="" class="btn btn-primary rounded-pill py-2 px-4 m-2">More Detail <i class="fa fa-arrow-right ms-2"></i></a>
+                            <a href="" class="btn btn-dark rounded-pill py-2 px-4 m-2">Add to Cart <i class="fa fa-cart-plus ms-2"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="store-item position-relative text-center">
+                        <img class="img-fluid" src="img/product-22.jpg" alt="">
+                        <div class="p-4">
+                            <div class="text-center mb-3">
+                                <small class="fa fa-star text-primary"></small>
+                                <small class="fa fa-star text-primary"></small>
+                                <small class="fa fa-star text-primary"></small>
+                                <small class="fa fa-star text-primary"></small>
+                                <small class="fa fa-star text-primary"></small>
+                            </div>
+                            <h4 class="mb-3">Soursop Tea</h4>
+                            <p>Rich in natural plant compounds and supports overall wellness.</p>
+                           
+                        </div>
+                        <div class="store-overlay">
+                            <a href="" class="btn btn-primary rounded-pill py-2 px-4 m-2">More Detail <i class="fa fa-arrow-right ms-2"></i></a>
+                            <a href="" class="btn btn-dark rounded-pill py-2 px-4 m-2">Add to Cart <i class="fa fa-cart-plus ms-2"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="store-item position-relative text-center">
+                        <img class="img-fluid" src="img/product-33.jpg" alt="">
+                        <div class="p-4">
+                            <div class="text-center mb-3">
+                                <small class="fa fa-star text-primary"></small>
+                                <small class="fa fa-star text-primary"></small>
+                                <small class="fa fa-star text-primary"></small>
+                                <small class="fa fa-star text-primary"></small>
+                                <small class="fa fa-star text-primary"></small>
+                            </div>
+                            <h4 class="mb-3">Moringa Tea</h4>
+                            <p>Nutrient-rich and known for supporting energy and balance.</p>
+                            
+                        </div>
+                        <div class="store-overlay">
+                            <a href="" class="btn btn-primary rounded-pill py-2 px-4 m-2">More Detail <i class="fa fa-arrow-right ms-2"></i></a>
+                            <a href="" class="btn btn-dark rounded-pill py-2 px-4 m-2">Add to Cart <i class="fa fa-cart-plus ms-2"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 text-center wow fadeInUp" data-wow-delay="0.1s">
+                    <a href="store.html" class="btn btn-primary rounded-pill py-3 px-5">View More Products</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Store End -->
+
+
+    <!-- Testimonial Start -->
+<div class="container-fluid testimonial py-5 my-5">
+    <div class="container py-5">
+        <div class="section-title text-center mx-auto wow fadeInUp" data-wow-delay="0.1s" style="max-width: 500px;">
+            <p class="fs-5 fw-medium fst-italic text-white">Testimonial</p>
+            <h1 class="display-6">What our clients say about our tea</h1>
+        </div>
+
+        <div class="owl-carousel testimonial-carousel wow fadeInUp" data-wow-delay="0.5s">
+            
+            <!-- Testimonial 1 -->
+            <div class="testimonial-item p-4 p-lg-5 text-center">
+                <div class="mb-3 text-warning fs-5">
+                    ★★★★★
+                </div>
+                <p class="mb-4">
+                    “I started using the Senna Tea and within days I felt lighter and more refreshed. 
+                    It’s gentle, effective, and now part of my routine.”
+                </p>
+                <div class="d-flex align-items-center justify-content-center">
+                    <img class="img-fluid flex-shrink-0 rounded-circle" src="img/testimonial-1.jpg" alt="Chioma" style="width: 60px; height: 60px;">
+                    <div class="text-start ms-3">
+                        <h5>Angela.</h5>
+                        <span class="text-primary">Canada</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonial 2 -->
+            <div class="testimonial-item p-4 p-lg-5 text-center">
+                <div class="mb-3 text-warning fs-5">
+                    ★★★★★
+                </div>
+                <p class="mb-4">
+                    “The Moringa Tea gives me natural energy without the crash. 
+                    You can tell it’s high quality and truly organic.”
+                </p>
+                <div class="d-flex align-items-center justify-content-center">
+                    <img class="img-fluid flex-shrink-0 rounded-circle" src="img/testimonial-2.jpg" alt="Tunde" style="width: 60px; height: 60px;">
+                    <div class="text-start ms-3">
+                        <h5>Edward.</h5>
+                        <span class="text-primary">Canada</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonial 3 -->
+            <div class="testimonial-item p-4 p-lg-5 text-center">
+                <div class="mb-3 text-warning fs-5">
+                    ★★★★★
+                </div>
+                <p class="mb-4">
+                    “I love the Blackcurrant Tea—amazing flavor and so refreshing. 
+                    It feels like a healthy treat I actually look forward to.”
+                </p>
+                <div class="d-flex align-items-center justify-content-center">
+                    <img class="img-fluid flex-shrink-0 rounded-circle" src="img/testimonial-3.jpg" alt="Amaka" style="width: 60px; height: 60px;">
+                    <div class="text-start ms-3">
+                        <h5>Sussan.</h5>
+                        <span class="text-primary">Canada</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+<!-- Testimonial End -->
+
+<!-- Owl Carousel Settings (Add this JS) -->
+<script>
+$('.testimonial-carousel').owlCarousel({
+    loop: true,
+    margin: 20,
+    autoplay: true,
+    autoplayTimeout: 3500,
+    autoplayHoverPause: true,
+    smartSpeed: 1000,
+    center: true,
+    dots: true,
+    nav: false,
+    responsive:{
+        0:{ items:1 },
+        768:{ items:2 },
+        992:{ items:3 }
+    }
+});
+</script>
+
+
+    
+
+<!-- Footer Start -->
+<div class="container-fluid bg-dark footer mt-5 py-5 wow fadeIn" data-wow-delay="0.1s">
+    <div class="container py-5">
+        <div class="row g-5">
+            <div class="col-lg-3 col-md-6">
+                <h4 class="text-primary mb-4">Our Office</h4>
+                <p class="mb-2"><i class="fa fa-map-marker-alt text-primary me-3"></i>Canada</p>
+                <p class="mb-2"><i class="fa fa-phone-alt text-primary me-3"></i>+1 437 339 0692</p>
+                <p class="mb-2"><i class="fa fa-envelope text-primary me-3"></i>holisticwellness
+                    @aurevaherbals.com</p>
+                <div class="d-flex pt-3">
+                    <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i class="fab fa-twitter"></i></a>
+                    <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i class="fab fa-facebook-f"></i></a>
+                    <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i class="fab fa-youtube"></i></a>
+                    <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <h4 class="text-primary mb-4">Quick Links</h4>
+                <a class="btn btn-link" href="about.html">About Us</a>
+                <a class="btn btn-link" href="contact.html">Contact Us</a>
+                <a class="btn btn-link" href="store.html">Store</a>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <h4 class="text-primary mb-4">Business Hours</h4>
+                <p class="mb-1">Monday - Friday</p>
+                <h6 class="text-light">09:00 am - 07:00 pm</h6>
+                <p class="mb-1">Saturday</p>
+                <h6 class="text-light">09:00 am - 12:00 pm</h6>
+                <p class="mb-1">Sunday</p>
+                <h6 class="text-light">Closed</h6>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <h4 class="text-primary mb-4">Newsletter</h4>
+                <p> Subscribe to our newsletter for updates on our new natural health products, latest arrivals, and exclusive offers to support your wellness journey. </p>
+
+                <div class="position-relative w-100">
+                    <input
+                        class="form-control bg-transparent w-100 py-3 ps-4 pe-5"
+                        type="email"
+                        placeholder="Your email"
+                        style="color: white; caret-color: white;"
+                    >
+
+                    <button
+                        type="button"
+                        class="btn btn-primary py-2 position-absolute top-0 end-0 mt-2 me-2"
+                    >
+                        SignUp
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Footer End -->
+
+ 
+
+
+    <!-- Copyright Start -->
+    <div class="container-fluid copyright py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    &copy; <a class="fw-medium" href="#">Aureva Herbals</a>, All Right Reserved.
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <!--/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. If you'd like to use the template without the footer author’s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. ***/-->
+                    Designed By <a class="fw-medium" href="https://wa.me/message/FXNRKNW7PG4DJ1">Brand Mint</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Copyright End -->
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+    <!-- Website Search Start -->
+<div id="siteSearchOverlay" class="site-search-overlay">
+
+    <div class="site-search-box">
+
+        <div class="site-search-header">
+            <h4 class="mb-0">Search Aureva Herbals</h4>
+
+            <button
+                type="button"
+                id="closeSiteSearch"
+                class="site-search-close"
+                aria-label="Close search"
+            >
+                &times;
+            </button>
+        </div>
+
+        <div class="site-search-form">
+
+            <div class="site-search-input-wrapper">
+                <i class="fa fa-search"></i>
+
+                <input
+                    type="search"
+                    id="siteSearchInput"
+                    placeholder="Search products, tea, wellness, about..."
+                    autocomplete="off"
+                    aria-label="Search website"
+                >
+
+                <button
+                    type="button"
+                    id="clearSiteSearch"
+                    class="site-search-clear"
+                    aria-label="Clear search"
+                    title="Clear"
+                >
+                    &times;
+                </button>
+            </div>
+
+        </div>
+
+        <div id="siteSearchStatus" class="site-search-status">
+            Start typing to search the website.
+        </div>
+
+        <div id="siteSearchResults" class="site-search-results"></div>
+
+    </div>
+
+</div>
+<!-- Website Search End -->
+
+    <!-- JavaScript Libraries -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+    <a href="https://wa.me/14373390692" class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp"></i></a>
+</body>
+
+</html>
