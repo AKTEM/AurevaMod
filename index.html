@@ -732,27 +732,49 @@ $('.testimonial-carousel').owlCarousel({
 
 
     
-
 <!-- Footer Start -->
 <div class="container-fluid bg-dark footer mt-5 py-5 wow fadeIn" data-wow-delay="0.1s">
     <div class="container py-5">
         <div class="row g-5">
+
             <div class="col-lg-3 col-md-6">
                 <h4 class="text-primary mb-4">Our Office</h4>
-                <p class="mb-2"><i class="fa fa-map-marker-alt text-primary me-3"></i>Canada</p>
-                <p class="mb-2"><i class="fa fa-phone-alt text-primary me-3"></i>+1 437 339 0692</p>
-                <p class="mb-2"><i class="fa fa-envelope text-primary me-3"></i>holisticwellness
-                    @aurevaherbals.com</p>
+
+                <p class="mb-2">
+                    <i class="fa fa-map-marker-alt text-primary me-3"></i>Canada
+                </p>
+
+                <p class="mb-2">
+                    <i class="fa fa-phone-alt text-primary me-3"></i>+1 437 339 0692
+                </p>
+
+                <p class="mb-2">
+                    <i class="fa fa-envelope text-primary me-3"></i>holisticwellness
+                    @aurevaherbals.com
+                </p>
+
                 <div class="d-flex pt-3">
-                    <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i class="fab fa-twitter"></i></a>
-                    <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i class="fab fa-facebook-f"></i></a>
-                    <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i class="fab fa-youtube"></i></a>
-                    <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i class="fab fa-linkedin-in"></i></a>
+                    <a class="btn btn-square btn-primary rounded-circle me-2" href="">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+
+                    <a class="btn btn-square btn-primary rounded-circle me-2" href="">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+
+                    <a class="btn btn-square btn-primary rounded-circle me-2" href="">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+
+                    <a class="btn btn-square btn-primary rounded-circle me-2" href="">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
                 </div>
             </div>
 
             <div class="col-lg-3 col-md-6">
                 <h4 class="text-primary mb-4">Quick Links</h4>
+
                 <a class="btn btn-link" href="about.html">About Us</a>
                 <a class="btn btn-link" href="contact.html">Contact Us</a>
                 <a class="btn btn-link" href="store.html">Store</a>
@@ -760,38 +782,112 @@ $('.testimonial-carousel').owlCarousel({
 
             <div class="col-lg-3 col-md-6">
                 <h4 class="text-primary mb-4">Business Hours</h4>
+
                 <p class="mb-1">Monday - Friday</p>
                 <h6 class="text-light">09:00 am - 07:00 pm</h6>
+
                 <p class="mb-1">Saturday</p>
                 <h6 class="text-light">09:00 am - 12:00 pm</h6>
+
                 <p class="mb-1">Sunday</p>
                 <h6 class="text-light">Closed</h6>
             </div>
 
+            <!-- Newsletter Start -->
             <div class="col-lg-3 col-md-6">
                 <h4 class="text-primary mb-4">Newsletter</h4>
-                <p> Subscribe to our newsletter for updates on our new natural health products, latest arrivals, and exclusive offers to support your wellness journey. </p>
 
-                <div class="position-relative w-100">
+                <p>
+                    Subscribe to our newsletter for updates on our new natural
+                    health products, latest arrivals, and exclusive offers to
+                    support your wellness journey.
+                </p>
+
+                <form
+                    id="newsletterForm"
+                    onsubmit="handleNewsletterSignup(event)"
+                    style="display:flex !important; flex-direction:column !important; align-items:stretch !important; gap:10px !important; width:100% !important; position:static !important;"
+                >
                     <input
-                        class="form-control bg-transparent w-100 py-3 ps-4 pe-5"
+                        id="newsletterEmail"
+                        class="form-control bg-transparent"
                         type="email"
+                        name="email"
                         placeholder="Your email"
-                        style="color: white; caret-color: white;"
+                        aria-label="Your email address"
+                        required
+                        style="display:block !important; position:static !important; width:100% !important; max-width:100% !important; box-sizing:border-box !important; padding:12px 16px !important; min-height:48px !important; margin:0 !important; color:white !important; caret-color:white !important; background-color:transparent !important;"
                     >
 
                     <button
-                        type="button"
-                        class="btn btn-primary py-2 position-absolute top-0 end-0 mt-2 me-2"
+                        id="newsletterButton"
+                        type="submit"
+                        class="btn btn-primary"
+                        style="display:block !important; position:static !important; width:100% !important; max-width:100% !important; box-sizing:border-box !important; padding:12px 16px !important; margin:0 !important; min-height:46px !important;"
                     >
-                        SignUp
+                        Sign Up
                     </button>
-                </div>
+
+                    <div
+                        id="newsletterMessage"
+                        role="status"
+                        aria-live="polite"
+                        style="display:none; width:100%; box-sizing:border-box; padding:10px 12px; border-radius:5px; font-size:14px; line-height:1.5;"
+                    ></div>
+                </form>
             </div>
+            <!-- Newsletter End -->
+
         </div>
     </div>
 </div>
 <!-- Footer End -->
+
+<script>
+    let newsletterTimeout;
+
+    function handleNewsletterSignup(event) {
+        event.preventDefault();
+
+        const emailInput = document.getElementById("newsletterEmail");
+        const message = document.getElementById("newsletterMessage");
+        const button = document.getElementById("newsletterButton");
+
+        clearTimeout(newsletterTimeout);
+
+        message.style.display = "block";
+
+        if (!emailInput.checkValidity()) {
+            message.textContent = "Please enter a valid email address.";
+            message.style.backgroundColor = "#842029";
+            message.style.color = "#ffffff";
+
+            emailInput.reportValidity();
+
+            newsletterTimeout = setTimeout(function () {
+                message.style.display = "none";
+            }, 2000);
+
+            return;
+        }
+
+        message.textContent = "Thank you! Your email has been received!";
+        message.style.backgroundColor = "#d1e7dd";
+        message.style.color = "#0f5132";
+
+        button.textContent = "Signed Up!";
+        emailInput.value = "";
+
+        newsletterTimeout = setTimeout(function () {
+            message.style.display = "none";
+            button.textContent = "Sign Up";
+        }, 2000);
+    }
+</script>
+
+
+
+
 
  
 
@@ -837,7 +933,7 @@ $('.testimonial-carousel').owlCarousel({
         <div class="site-search-form">
 
             <div class="site-search-input-wrapper">
-                <i class="fa fa-search"></i>
+                <i class=""></i>
 
                 <input
                     type="search"
