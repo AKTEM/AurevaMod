@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -8,353 +9,414 @@
     <meta content="" name="keywords">
     <meta content="" name="description">
 
-    <!-- Favicon -->
     <link href="img/favicon.ico" rel="icon">
 
-    <!-- Google Web Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
 
-    <!-- Icon Font Stylesheet -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
 
-    <!-- Libraries Stylesheet -->
     <link href="lib/animate/animate.min.css" rel="stylesheet">
     <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
 
-    <!-- Customized Bootstrap Stylesheet -->
     <link href="css/bootstrap.min.css" rel="stylesheet">
-
-    <!-- Template Stylesheet -->
     <link href="css/style.css" rel="stylesheet">
+
+    <style>
+        /* Force About story text to share one left alignment */
+        .aureva-about,
+        .aureva-about * {
+            box-sizing: border-box;
+        }
+
+        .aureva-about {
+            width: 100%;
+            margin-left: 0 !important;
+            margin-right: 0 !important;
+            padding-left: 0 !important;
+            padding-right: 0 !important;
+        }
+
+        .aureva-about .section-title,
+        .aureva-about .story-block,
+        .aureva-about .story-block h5,
+        .aureva-about .story-block p,
+        .aureva-about .founder-block,
+        .aureva-about .founder-block p {
+            margin-left: 0 !important;
+            padding-left: 0 !important;
+            text-indent: 0 !important;
+        }
+
+        .aureva-about .story-block p,
+        .aureva-about .founder-block p {
+            width: 100% !important;
+            max-width: 100% !important;
+            display: block !important;
+            text-align: left !important;
+            margin-right: 0 !important;
+        }
+
+        .aureva-about .story-image {
+            display: block;
+            width: 100%;
+            max-width: 420px;
+            height: auto;
+            margin: 15px 0 0 0 !important;
+        }
+    </style>
 </head>
 
 <body>
+
     <!-- Spinner Start -->
     <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
         <div class="spinner-border text-primary" role="status" style="width: 3rem; height: 3rem;"></div>
     </div>
     <!-- Spinner End -->
 
+
     <!-- Navbar Start -->
-<div class="container-fluid bg-white sticky-top">
-    <div class="container">
-        <nav class="navbar navbar-expand-lg bg-white navbar-light py-2 py-lg-0">
+    <div class="container-fluid bg-white sticky-top">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg bg-white navbar-light py-2 py-lg-0">
 
-            <!-- Website Logo -->
-            <a href="index.html" class="navbar-brand">
-                <img class="img-fluid" src="img/logo.jpg" alt="Aureva Herbals Logo">
-            </a>
+                <a href="index.html" class="navbar-brand">
+                    <img class="img-fluid" src="img/logo.jpg" alt="Aureva Herbals Logo">
+                </a>
 
-            <!-- Search Button -->
-            <button
-                type="button"
-                id="siteSearchButton"
-                class="btn btn-outline-primary rounded-circle d-flex align-items-center justify-content-center ms-auto me-2"
-                style="width: 42px; height: 42px; flex-shrink: 0;"
-                aria-label="Search website"
-                title="Search">
-                <i class="fa fa-search" aria-hidden="true"></i>
-            </button>
+                <button type="button"
+                    id="siteSearchButton"
+                    class="btn btn-outline-primary rounded-circle d-flex align-items-center justify-content-center ms-auto me-2"
+                    style="width:42px;height:42px;flex-shrink:0;"
+                    aria-label="Search website"
+                    title="Search">
+                    <i class="fa fa-search" aria-hidden="true"></i>
+                </button>
 
-            <!-- Mobile Navigation Toggle -->
-            <button
-                type="button"
-                class="navbar-toggler ms-0"
-                data-bs-toggle="collapse"
-                data-bs-target="#navbarCollapse"
-                aria-controls="navbarCollapse"
-                aria-expanded="false"
-                aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
+                <button type="button"
+                    class="navbar-toggler ms-0"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarCollapse"
+                    aria-controls="navbarCollapse"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
 
-            <!-- Navigation Links -->
-            <div class="collapse navbar-collapse" id="navbarCollapse">
-                <div class="navbar-nav ms-auto">
-
-                    <!-- Home: Dark grey normally, lemon green on hover -->
-                    <a href="index.html"
-                       class="nav-item nav-link active"
-                       style="color: #252C30;"
-                       onmouseover="this.style.setProperty('color', '#88B44E', 'important')"
-                       onmouseout="this.style.setProperty('color', '#252C30', 'important')">
-                        Home
-                    </a>
-
-                    <a href="about.html" class="nav-item nav-link">About</a>
-                    <a href="store.html" class="nav-item nav-link">Store</a>
-                    <a href="contact.html" class="nav-item nav-link">Contact</a>
-
+                <div class="collapse navbar-collapse" id="navbarCollapse">
+                    <div class="navbar-nav ms-auto">
+                        <a href="index.html" class="nav-item nav-link" style="color:#252C30;">Home</a>
+                        <a href="about.html" class="nav-item nav-link active">About</a>
+                        <a href="store.html" class="nav-item nav-link">Store</a>
+                        <a href="contact.html" class="nav-item nav-link">Contact</a>
+                    </div>
                 </div>
-            </div>
 
-        </nav>
-    </div>
-</div>
-<!-- Navbar End -->
-
-   
-
-    <!-- Page Header Start -->
-    <div class="container-fluid page-header py-5 mb-5 wow fadeIn" data-wow-delay="0.1s">
-        <div class="container text-center py-5">
-            <h1 class="display-2 text-dark mb-4 animated slideInDown">About Us</h1>
-            <nav aria-label="breadcrumb animated slideInDown">
-                <ol class="breadcrumb justify-content-center mb-0">
-                    <li class="breadcrumb-item"><a href="#">Home</a></li>
-                    <li class="breadcrumb-item"><a href="#">Pages</a></li>
-                    <li class="breadcrumb-item text-dark" aria-current="page">About</li>
-                </ol>
             </nav>
         </div>
     </div>
-    <!-- Page Header End -->
+    <!-- Navbar End -->
 
 
-   <div class="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
-    <div class="section-title">
-        <p class="fs-5 fw-medium fst-italic text-primary">About Aureva Herbals</p>
-        <h1 class="display-6">A Journey to Natural Wellness</h1>
-    </div>
 
-    <div class="row g-3 mb-4">
-        <div class="col-sm-4">
-            <img class="img-fluid bg-white w-100" src="img/about-5.jpg" alt="">
-        </div>
-        <div class="col-sm-8">
-            <h5>A Personal Journey That Sparked a Purpose</h5>
-            <p class="mb-0">
-                Moving to a different country 15 years ago changed my life forever. I struggled with digestive issues, and no amount of vegetables or fruit seemed to help. This led me on a deep journey into understanding gut health and discovering what truly works.
-            </p>
-        </div>
-    </div>
-
-    <div class="border-top mb-4"></div>
-
-    <div class="row g-3">
-        <div class="col-sm-8">
-            <h5>From Healing to a Holistic Lifestyle</h5>
-            <p class="mb-0">
-                Through research and personal experience, I embraced a holistic lifestyle—eating clean, living intentionally, and becoming a passionate tea lover. This simple yet powerful shift transformed my digestive system for the better.
-            </p>
-        </div>
-        <div class="col-sm-4">
-            <img class="img-fluid bg-white w-100" src="img/about-11.jpg" alt="">
-        </div>
-    </div>
-
-    <div class="border-top mt-4 pt-3">
-        <p class="mb-2">
-            What started as a personal healing journey became a mission: to help others discover natural wellness. That is how <strong>Aureva Herbals</strong> was born—a space where organic and holistic living meets purity and nature.
-        </p>
-        <h6 class="text-primary mt-3">— Liz Kuzel, Founder</h6>
+<!-- Page Header Start -->
+<div class="container-fluid page-header py-5 mb-5 wow fadeIn" data-wow-delay="0.1s">
+    <div class="container text-center py-5">
+        <h1 class="display-2 text-dark mb-4 animated slideInDown">About Us</h1>
+        <nav aria-label="breadcrumb animated slideInDown">
+            <ol class="breadcrumb justify-content-center mb-0">
+                <li class="breadcrumb-item"><a href="#">Home</a></li>
+                <li class="breadcrumb-item"><a href="#">Pages</a></li>
+                <li class="breadcrumb-item text-dark" aria-current="page">About</li>
+            </ol>
+        </nav>
     </div>
 </div>
+<!-- Page Header End -->
 
-<!-- FAQ Start -->
-<div class="container-xxl py-5">
-    <div class="container">
-        
-        <div class="section-title text-center mx-auto mb-5" style="max-width: 600px;">
-            <p class="fs-5 fw-medium fst-italic text-primary">FAQ</p>
-            <h1 class="display-6">Frequently Asked Questions</h1>
-        </div>
 
-        <div class="row g-4">
-            
-            <!-- Question 1 -->
-            <div class="col-md-4 wow fadeInUp" data-wow-delay="0.1s">
-                <div class="p-4 bg-white shadow-sm h-100">
-                    <h5>Are your teas meant to cure diseases?</h5>
-                    <p class="mb-0">
-                        No. Our teas are not intended to diagnose, treat, cure, or prevent any disease.
+
+<!-- About Aureva Herbals Start -->
+<div class="container-xxl py-5" style="padding-left: 0 !important; padding-right: 0 !important;">
+    <div class="container-fluid" style="padding-left: 0 !important; padding-right: 0 !important;">
+
+        <div class="row g-0 align-items-center">
+
+            <!-- LEFT SIDE: TEXT CONTENT -->
+            <div class="col-12 col-lg-6 wow fadeIn"
+                 data-wow-delay="0.5s"
+                 style="padding: 0 10px 0 15px !important; text-align: left !important;">
+
+                <!-- Section Heading -->
+                <div class="section-title"
+                     style="margin: 0 0 25px 0 !important; padding: 0 !important; text-align: left !important;">
+
+                    <p class="fs-5 fw-medium fst-italic text-primary"
+                       style="text-align: left !important; margin: 0 0 10px 0 !important; padding: 0 !important;">
+                        About Aureva Herbals
                     </p>
+
+                    <h1 class="display-6"
+                        style="text-align: left !important; margin: 0 !important; padding: 0 !important;">
+                        A Journey to Natural Wellness
+                    </h1>
                 </div>
+
+                <!-- First Story -->
+                <div style="width: 100% !important; margin: 0 0 25px 0 !important; padding: 0 !important;">
+
+                    <h5 style="text-align: left !important; margin: 0 0 10px 0 !important; padding: 0 !important;">
+                        A Personal Journey That Sparked a Purpose
+                    </h5>
+
+                    <p style="text-align: justify !important; text-align-last: left !important; text-justify: inter-word !important; line-height: 1.8 !important; margin: 0 !important; padding: 0 !important; width: 100% !important;">
+                        Moving to a different country 15 years ago changed my life forever. I struggled with digestive issues, and no amount of vegetables or fruit seemed to help. This led me on a deep journey into understanding gut health and discovering what truly works.
+                    </p>
+
+                </div>
+
+                <!-- Divider -->
+                <div class="border-top" style="margin: 20px 0 !important;"></div>
+
+                <!-- Second Story -->
+                <div style="width: 100% !important; margin: 0 0 25px 0 !important; padding: 0 !important;">
+
+                    <h5 style="text-align: left !important; margin: 0 0 10px 0 !important; padding: 0 !important;">
+                        From Healing to a Holistic Lifestyle
+                    </h5>
+
+                    <p style="text-align: justify !important; text-align-last: left !important; text-justify: inter-word !important; line-height: 1.8 !important; margin: 0 !important; padding: 0 !important; width: 100% !important;">
+                        Through research and personal experience, I embraced a holistic lifestyle—eating clean, living intentionally, and becoming a passionate tea lover. This simple yet powerful shift transformed my digestive system for the better.
+                    </p>
+
+                </div>
+
+                <!-- Founder's Message -->
+                <div class="border-top"
+                     style="margin: 20px 0 0 0 !important; padding: 20px 0 0 0 !important;">
+
+                    <p style="text-align: justify !important; text-align-last: left !important; text-justify: inter-word !important; line-height: 1.8 !important; margin: 0 !important; padding: 0 !important;">
+                        What started as a personal healing journey became a mission: to help others discover natural wellness. That is how <strong>Aureva Herbals</strong> was born—a space where organic and holistic living meets purity and nature.
+                    </p>
+
+                    <h6 class="text-primary"
+                        style="text-align: left !important; margin: 15px 0 0 0 !important; padding: 0 !important;">
+                        — Liz Kuzel, Founder
+                    </h6>
+
+                </div>
+
             </div>
 
-            <!-- Question 2 -->
-            <div class="col-md-4 wow fadeInUp" data-wow-delay="0.3s">
-                <div class="p-4 bg-white shadow-sm h-100">
-                    <h5>Can pregnant or breastfeeding mothers take these teas?</h5>
-                    <p class="mb-0">
-                        Please consult your medical professional before use.
-                    </p>
-                </div>
-            </div>
 
-            <!-- Question 3 -->
-            <div class="col-md-4 wow fadeInUp" data-wow-delay="0.5s">
-                <div class="p-4 bg-white shadow-sm h-100">
-                    <h5>Are your teas organic?</h5>
-                    <p class="mb-0">
-                        Yes, all Aureva Herbal teas are 100% organic, vegan, and cruelty-free.
-                    </p>
-                </div>
-            </div>
+            <!-- RIGHT SIDE: SINGLE IMAGE -->
+<div class="col-12 col-lg-6 wow fadeIn"
+     data-wow-delay="0.7s"
+     style="padding: 10px !important;">
 
-        </div>
+    <div style="width: 70% !important; margin: 0 auto !important; padding: 0 !important;">
+
+        <img src="img/about-11.jpg"
+             alt="Aureva Herbals Holistic Lifestyle"
+             class="img-fluid"
+             style="width: 100% !important; height: auto !important; aspect-ratio: 1 / 1 !important; object-fit: cover !important; display: block !important; margin: 0 !important;">
 
     </div>
+
 </div>
-<!-- FAQ End -->
-
-
-
-<!-- Footer Start -->
-<div class="container-fluid bg-dark footer mt-5 py-5 wow fadeIn" data-wow-delay="0.1s">
-    <div class="container py-5">
-        <div class="row g-5">
-
-            <div class="col-lg-3 col-md-6">
-                <h4 class="text-primary mb-4">Our Office</h4>
-
-                <p class="mb-2">
-                    <i class="fa fa-map-marker-alt text-primary me-3"></i>Canada
-                </p>
-
-                <p class="mb-2">
-                    <i class="fa fa-phone-alt text-primary me-3"></i>+1 437 339 0692
-                </p>
-
-                <p class="mb-2">
-                    <i class="fa fa-envelope text-primary me-3"></i>holisticwellness
-                    @aurevaherbals.com
-                </p>
-
-                <div class="d-flex pt-3">
-                    <a class="btn btn-square btn-primary rounded-circle me-2" href="">
-                        <i class="fab fa-twitter"></i>
-                    </a>
-
-                    <a class="btn btn-square btn-primary rounded-circle me-2" href="">
-                        <i class="fab fa-facebook-f"></i>
-                    </a>
-
-                    <a class="btn btn-square btn-primary rounded-circle me-2" href="">
-                        <i class="fab fa-youtube"></i>
-                    </a>
-
-                    <a class="btn btn-square btn-primary rounded-circle me-2" href="">
-                        <i class="fab fa-linkedin-in"></i>
-                    </a>
                 </div>
+
             </div>
-
-            <div class="col-lg-3 col-md-6">
-                <h4 class="text-primary mb-4">Quick Links</h4>
-
-                <a class="btn btn-link" href="about.html">About Us</a>
-                <a class="btn btn-link" href="contact.html">Contact Us</a>
-                <a class="btn btn-link" href="store.html">Store</a>
-            </div>
-
-            <div class="col-lg-3 col-md-6">
-                <h4 class="text-primary mb-4">Business Hours</h4>
-
-                <p class="mb-1">Monday - Friday</p>
-                <h6 class="text-light">09:00 am - 07:00 pm</h6>
-
-                <p class="mb-1">Saturday</p>
-                <h6 class="text-light">09:00 am - 12:00 pm</h6>
-
-                <p class="mb-1">Sunday</p>
-                <h6 class="text-light">Closed</h6>
-            </div>
-
-            <!-- Newsletter Start -->
-            <div class="col-lg-3 col-md-6">
-                <h4 class="text-primary mb-4">Newsletter</h4>
-
-                <p>
-                    Subscribe to our newsletter for updates on our new natural
-                    health products, latest arrivals, and exclusive offers to
-                    support your wellness journey.
-                </p>
-
-                <form
-                    id="newsletterForm"
-                    onsubmit="handleNewsletterSignup(event)"
-                    style="display:flex !important; flex-direction:column !important; align-items:stretch !important; gap:10px !important; width:100% !important; position:static !important;"
-                >
-                    <input
-                        id="newsletterEmail"
-                        class="form-control bg-transparent"
-                        type="email"
-                        name="email"
-                        placeholder="Your email"
-                        aria-label="Your email address"
-                        required
-                        style="display:block !important; position:static !important; width:100% !important; max-width:100% !important; box-sizing:border-box !important; padding:12px 16px !important; min-height:48px !important; margin:0 !important; color:white !important; caret-color:white !important; background-color:transparent !important;"
-                    >
-
-                    <button
-                        id="newsletterButton"
-                        type="submit"
-                        class="btn btn-primary"
-                        style="display:block !important; position:static !important; width:100% !important; max-width:100% !important; box-sizing:border-box !important; padding:12px 16px !important; margin:0 !important; min-height:46px !important;"
-                    >
-                        Sign Up
-                    </button>
-
-                    <div
-                        id="newsletterMessage"
-                        role="status"
-                        aria-live="polite"
-                        style="display:none; width:100%; box-sizing:border-box; padding:10px 12px; border-radius:5px; font-size:14px; line-height:1.5;"
-                    ></div>
-                </form>
-            </div>
-            <!-- Newsletter End -->
 
         </div>
     </div>
 </div>
-<!-- Footer End -->
+<!-- About Aureva Herbals End -->
 
-<script>
-    let newsletterTimeout;
 
-    function handleNewsletterSignup(event) {
-        event.preventDefault();
 
-        const emailInput = document.getElementById("newsletterEmail");
-        const message = document.getElementById("newsletterMessage");
-        const button = document.getElementById("newsletterButton");
 
-        clearTimeout(newsletterTimeout);
 
-        message.style.display = "block";
+    <!-- FAQ Start -->
+    <div class="container-xxl py-5">
+        <div class="container">
 
-        if (!emailInput.checkValidity()) {
-            message.textContent = "Please enter a valid email address.";
-            message.style.backgroundColor = "#842029";
-            message.style.color = "#ffffff";
+            <div class="section-title text-center mx-auto mb-5" style="max-width:600px;">
+                <p class="fs-5 fw-medium fst-italic text-primary">FAQ</p>
+                <h1 class="display-6">Frequently Asked Questions</h1>
+            </div>
 
-            emailInput.reportValidity();
+            <div class="row g-4">
+
+                <div class="col-md-4 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="p-4 bg-white shadow-sm h-100">
+                        <h5>Are your teas meant to cure diseases?</h5>
+                        <p class="mb-0">
+                            No. Our teas are not intended to diagnose, treat, cure, or prevent any disease.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="p-4 bg-white shadow-sm h-100">
+                        <h5>Can pregnant or breastfeeding mothers take these teas?</h5>
+                        <p class="mb-0">
+                            Please consult your medical professional before use.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="p-4 bg-white shadow-sm h-100">
+                        <h5>Are your teas organic?</h5>
+                        <p class="mb-0">
+                            Yes, all Aureva Herbal teas are 100% organic, vegan, and cruelty-free.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+    <!-- FAQ End -->
+
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-dark footer mt-5 py-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container py-5">
+            <div class="row g-5">
+
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-primary mb-4">Our Office</h4>
+
+                    <p class="mb-2">
+                        <i class="fa fa-map-marker-alt text-primary me-3"></i>Canada
+                    </p>
+
+                    <p class="mb-2">
+                        <i class="fa fa-phone-alt text-primary me-3"></i>+1 437 339 0692
+                    </p>
+
+                    <p class="mb-2">
+                        <i class="fa fa-envelope text-primary me-3"></i>holisticwellness@aurevaherbals.com
+                    </p>
+
+                    <div class="d-flex pt-3">
+                        <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i class="fab fa-twitter"></i></a>
+                        <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i class="fab fa-youtube"></i></a>
+                        <a class="btn btn-square btn-primary rounded-circle me-2" href=""><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-primary mb-4">Quick Links</h4>
+                    <a class="btn btn-link" href="about.html">About Us</a>
+                    <a class="btn btn-link" href="contact.html">Contact Us</a>
+                    <a class="btn btn-link" href="store.html">Store</a>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-primary mb-4">Business Hours</h4>
+                    <p class="mb-1">Monday - Friday</p>
+                    <h6 class="text-light">09:00 am - 07:00 pm</h6>
+                    <p class="mb-1">Saturday</p>
+                    <h6 class="text-light">09:00 am - 12:00 pm</h6>
+                    <p class="mb-1">Sunday</p>
+                    <h6 class="text-light">Closed</h6>
+                </div>
+
+                <!-- Newsletter Start -->
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-primary mb-4">Newsletter</h4>
+
+                    <p>
+                        Subscribe to our newsletter for updates on our new natural
+                        health products, latest arrivals, and exclusive offers to
+                        support your wellness journey.
+                    </p>
+
+                    <form id="newsletterForm"
+                          onsubmit="handleNewsletterSignup(event)"
+                          style="display:flex !important;flex-direction:column !important;align-items:stretch !important;gap:10px !important;width:100% !important;position:static !important;">
+
+                        <input id="newsletterEmail"
+                               class="form-control bg-transparent"
+                               type="email"
+                               name="email"
+                               placeholder="Your email"
+                               aria-label="Your email address"
+                               required
+                               style="display:block !important;position:static !important;width:100% !important;max-width:100% !important;box-sizing:border-box !important;padding:12px 16px !important;min-height:48px !important;margin:0 !important;color:white !important;caret-color:white !important;background-color:transparent !important;">
+
+                        <button id="newsletterButton"
+                                type="submit"
+                                class="btn btn-primary"
+                                style="display:block !important;position:static !important;width:100% !important;max-width:100% !important;box-sizing:border-box !important;padding:12px 16px !important;margin:0 !important;min-height:46px !important;">
+                            Sign Up
+                        </button>
+
+                        <div id="newsletterMessage"
+                             role="status"
+                             aria-live="polite"
+                             style="display:none;width:100%;box-sizing:border-box;padding:10px 12px;border-radius:5px;font-size:14px;line-height:1.5;">
+                        </div>
+
+                    </form>
+                </div>
+                <!-- Newsletter End -->
+
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+
+    <script>
+        let newsletterTimeout;
+
+        function handleNewsletterSignup(event) {
+            event.preventDefault();
+
+            const emailInput = document.getElementById("newsletterEmail");
+            const message = document.getElementById("newsletterMessage");
+            const button = document.getElementById("newsletterButton");
+
+            clearTimeout(newsletterTimeout);
+
+            message.style.display = "block";
+
+            if (!emailInput.checkValidity()) {
+                message.textContent = "Please enter a valid email address.";
+                message.style.backgroundColor = "#842029";
+                message.style.color = "#ffffff";
+
+                emailInput.reportValidity();
+
+                newsletterTimeout = setTimeout(function () {
+                    message.style.display = "none";
+                }, 2000);
+
+                return;
+            }
+
+            message.textContent = "Thank you! Your email has been received!";
+            message.style.backgroundColor = "#d1e7dd";
+            message.style.color = "#0f5132";
+
+            button.textContent = "Signed Up!";
+            emailInput.value = "";
 
             newsletterTimeout = setTimeout(function () {
                 message.style.display = "none";
+                button.textContent = "Sign Up";
             }, 2000);
-
-            return;
         }
-
-        message.textContent = "Thank you! Your email has been received!";
-        message.style.backgroundColor = "#d1e7dd";
-        message.style.color = "#0f5132";
-
-        button.textContent = "Signed Up!";
-        emailInput.value = "";
-
-        newsletterTimeout = setTimeout(function () {
-            message.style.display = "none";
-            button.textContent = "Sign Up";
-        }, 2000);
-    }
-</script>
+    </script>
 
 
     <!-- Copyright Start -->
@@ -365,7 +427,6 @@
                     &copy; <a class="fw-medium" href="#">Aureva Herbals</a>, All Right Reserved.
                 </div>
                 <div class="col-md-6 text-center text-md-end">
-                    <!--/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. If you'd like to use the template without the footer author’s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. ***/-->
                     Designed By <a class="fw-medium" href="https://wa.me/message/FXNRKNW7PG4DJ1">Brand Mint</a>
                 </div>
             </div>
@@ -374,65 +435,57 @@
     <!-- Copyright End -->
 
 
-    <!-- Back to Top -->
-    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"><i class="bi bi-arrow-up"></i></a>
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top">
+        <i class="bi bi-arrow-up"></i>
+    </a>
 
-        <!-- Website Search Start -->
-<div id="siteSearchOverlay" class="site-search-overlay">
 
-    <div class="site-search-box">
+    <!-- Website Search Start -->
+    <div id="siteSearchOverlay" class="site-search-overlay">
+        <div class="site-search-box">
 
-        <div class="site-search-header">
-            <h4 class="mb-0">Search Aureva Herbals</h4>
+            <div class="site-search-header">
+                <h4 class="mb-0">Search Aureva Herbals</h4>
 
-            <button
-                type="button"
-                id="closeSiteSearch"
-                class="site-search-close"
-                aria-label="Close search"
-            >
-                &times;
-            </button>
-        </div>
-
-        <div class="site-search-form">
-
-            <div class="site-search-input-wrapper">
-                <i class=""></i>
-
-                <input
-                    type="search"
-                    id="siteSearchInput"
-                    placeholder="Search products, tea, wellness, about..."
-                    autocomplete="off"
-                    aria-label="Search website"
-                >
-
-                <button
-                    type="button"
-                    id="clearSiteSearch"
-                    class="site-search-clear"
-                    aria-label="Clear search"
-                    title="Clear"
-                >
+                <button type="button"
+                        id="closeSiteSearch"
+                        class="site-search-close"
+                        aria-label="Close search">
                     &times;
                 </button>
             </div>
 
+            <div class="site-search-form">
+                <div class="site-search-input-wrapper">
+                    <i class=""></i>
+
+                    <input type="search"
+                           id="siteSearchInput"
+                           placeholder="Search products, tea, wellness, about..."
+                           autocomplete="off"
+                           aria-label="Search website">
+
+                    <button type="button"
+                            id="clearSiteSearch"
+                            class="site-search-clear"
+                            aria-label="Clear search"
+                            title="Clear">
+                        &times;
+                    </button>
+                </div>
+            </div>
+
+            <div id="siteSearchStatus" class="site-search-status">
+                Start typing to search the website.
+            </div>
+
+            <div id="siteSearchResults" class="site-search-results"></div>
+
         </div>
-
-        <div id="siteSearchStatus" class="site-search-status">
-            Start typing to search the website.
-        </div>
-
-        <div id="siteSearchResults" class="site-search-results"></div>
-
     </div>
+    <!-- Website Search End -->
 
-</div>
-<!-- Website Search End -->
-   
-   
+
     <!-- JavaScript Libraries -->
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
@@ -443,8 +496,10 @@
 
     <!-- Template Javascript -->
     <script src="js/main.js"></script>
-     <a href="https://wa.me/14373390692" class="whatsapp-float" target="_blank">
-    <i class="fab fa-whatsapp"></i></a>
-</body>
 
+    <a href="https://wa.me/14373390692" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+</body>
 </html>
